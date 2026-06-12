@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio 7 Barbearia | Estilo & Precisão em Curitiba</title>
+    <meta name="description" content="Cortes de cabelo e barba com estilo, técnica avançada e precisão no Campo Comprido - Curitiba, PR. Conheça o Studio 7, agende online e faça parte do nosso clube de assinatura.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://studio7barbearia.com.br/">
+    <meta property="og:title" content="Studio 7 Barbearia | Estilo & Precisão em Curitiba">
+    <meta property="og:description" content="O melhor corte de cabelo e barba de Curitiba. Ambiente acolhedor, atendimento de alto nível técnico e agendamento simplificado.">
+    <meta property="og:image" content="logo.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo-link">
+                <div class="nav-logo">
+                    <img src="logo.png" alt="Studio 7 Logo" id="nav-logo-img">
+                    <span class="logo-text">Studio <span class="gold-text">7</span></span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">O Studio</a>
+                <a href="#services" class="nav-link">Serviços</a>
+                <a href="#subscription" class="nav-link">Clube 7</a>
+                <a href="#gallery" class="nav-link">Estilos</a>
+                <a href="#testimonials" class="nav-link">Avaliações</a>
+                <a href="#contact" class="nav-link">Contato</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://studio7barbearia.booksy.com" target="_blank" rel="noopener" class="btn btn-nav">
+                    <i class="fa-regular fa-calendar-check"></i> Agendar Online
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content container">
+            <div class="hero-badge reveal-fade">
+                <i class="fa-solid fa-scissors gold-text"></i> CORTES DE CABELO E BARBA COM ESTILO & PRECISÃO
+            </div>
+            <h1 class="hero-title reveal-slide-up">
+                Onde o Estilo Clássico <br>Encontra a <span class="gradient-text">Precisão Moderna</span>
+            </h1>
+            <p class="hero-subtitle reveal-fade">
+                Localizada no Campo Comprido em Curitiba, a Studio 7 une atendimento premium, alto nível técnico e um ambiente aconchegante feito para você se sentir em casa.
+            </p>
+            <div class="hero-actions reveal-fade">
+                <a href="https://studio7barbearia.booksy.com" target="_blank" rel="noopener" class="btn btn-primary btn-magnetic">
+                    <span>Agendar no Booksy</span> <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <a href="https://wa.me/5541992350747?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Studio%207%21" target="_blank" rel="noopener" class="btn btn-secondary btn-magnetic">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+            
+            <div class="hero-stats reveal-fade">
+                <div class="stat-item">
+                    <span class="stat-number">5.0</span>
+                    <span class="stat-label"><i class="fa-solid fa-star gold-text"></i> Google Maps (34 avaliações)</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Precisão e Estilo Garantidos</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">LGBTQ+</span>
+                    <span class="stat-label">Ambiente Acolhedor e Seguro</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Down Indicator -->
+        <a href="#about" class="scroll-down" aria-label="Ir para seção Sobre">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+            <span class="scroll-text">Role para Explorar</span>
+        </a>
+    </section>
+
+    <!-- About / Concept Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-slide-right">
+                    <div class="about-image-card">
+                        <img src="barbershop_interior.png" alt="Interior do Studio 7" class="about-img">
+                        <div class="about-badge">
+                            <span class="years">1.5+</span>
+                            <span class="badge-text">Anos de Histórico de Excelência</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-info reveal-slide-left">
+                    <span class="section-tag">O STUDIO</span>
+                    <h2 class="section-title">Mais que um corte, <br>uma experiência de <span class="gold-text">autoestima</span>.</h2>
+                    <p class="section-desc">
+                        No Studio 7 Barbearia, acreditamos que seu cabelo e sua barba dizem muito sobre quem você é. É por isso que combinamos as melhores técnicas de visagismo com o cuidado clássico da navalha quente.
+                    </p>
+                    <p class="section-desc">
+                        Liderado pelo experiente barbeiro **Alan** (reconhecido por nossos clientes como "o brabo"), o Studio 7 destaca-se pelo seu altíssimo nível técnico e atendimento impecável, criando um refúgio acolhedor para a comunidade local e sendo um estabelecimento orgulhosamente inclusivo e acolhedor (LGBTQ+ friendly).
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="feature-card">
+                            <div class="feature-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                            <div class="feature-text">
+                                <h3>Ambiente Aconchegante</h3>
+                                <p>Um espaço climatizado e agradável para relaxar enquanto cuidamos de você.</p>
+                            </div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                            <div class="feature-text">
+                                <h3>Nível Técnico Altíssimo</h3>
+                                <p>Cortes modernos, fade perfeito, barbas alinhadas e técnicas de alta precisão.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header reveal-fade">
+                <span class="section-tag">SERVIÇOS & TABELA</span>
+                <h2 class="section-title text-center">Nossos Cortes & Cuidados</h2>
+                <p class="section-desc text-center max-w-600">
+                    Escolha o serviço ideal para o seu estilo. Todos os nossos atendimentos incluem consultoria visual rápida para garantir o melhor resultado.
+                </p>
+            </div>
+
+            <!-- Services Grid with 3D Tilt Cards -->
+            <div class="services-grid">
+                <div class="service-card reveal-slide-up" data-tilt>
+                    <div class="service-card-bg"></div>
+                    <div class="service-icon"><i class="fa-solid fa-scissors"></i></div>
+                    <h3 class="service-name">Corte Masculino</h3>
+                    <p class="service-description">Cortes modernos ou tradicionais, fade impecável e finalização com pomada premium.</p>
+                    <div class="service-meta">
+                        <span class="service-time"><i class="fa-regular fa-clock"></i> 30 min</span>
+                        <span class="service-price">R$ 45,00</span>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-slide-up" data-tilt>
+                    <div class="service-card-bg"></div>
+                    <div class="service-icon"><i class="fa-solid fa-face-smile"></i></div>
+                    <h3 class="service-name">Barba Completa</h3>
+                    <p class="service-description">Alinhamento, toalha quente, navalha e hidratação com óleos essenciais para suavizar.</p>
+                    <div class="service-meta">
+                        <span class="service-time"><i class="fa-regular fa-clock"></i> 20 min</span>
+                        <span class="service-price">R$ 45,00</span>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-slide-up" data-tilt>
+                    <div class="service-card-bg"></div>
+                    <div class="service-icon"><i class="fa-solid fa-crown"></i></div>
+                    <h3 class="service-name">Corte & Barba</h3>
+                    <p class="service-description">O combo clássico completo. Cabelo e barba alinhados com a máxima precisão do Studio 7.</p>
+                    <div class="service-meta">
+                        <span class="service-time"><i class="fa-regular fa-clock"></i> 45 min</span>
+                        <span class="service-price">R$ 80,00</span>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-slide-up" data-tilt>
+                    <div class="service-card-bg"></div>
+                    <div class="service-icon"><i class="fa-solid fa-eye"></i></div>
+                    <h3 class="service-name">Corte & Sobrancelha</h3>
+                    <p class="service-description">Seu visual renovado com o corte impecável mais o design de sobrancelha na navalha.</p>
+                    <div class="service-meta">
+                        <span class="service-time"><i class="fa-regular fa-clock"></i> 35 min</span>
+                        <span class="service-price">R$ 50,00</span>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-slide-up" data-tilt>
+                    <div class="service-card-bg"></div>
+                    <div class="service-icon"><i class="fa-solid fa-gem"></i></div>
+                    <h3 class="service-name">Combo Supremo</h3>
+                    <p class="service-description">Corte completo, barba alinhada com toalha quente e finalização com design de sobrancelha.</p>
+                    <div class="service-meta">
+                        <span class="service-time"><i class="fa-regular fa-clock"></i> 45 min</span>
+                        <span class="service-price">R$ 85,00</span>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-slide-up" data-tilt>
+                    <div class="service-card-bg"></div>
+                    <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3 class="service-name">Acabamento</h3>
+                    <p class="service-description">Manutenção do contorno do cabelo (pézinho) para manter o visual limpo entre os cortes.</p>
+                    <div class="service-meta">
+                        <span class="service-time"><i class="fa-regular fa-clock"></i> 15 min</span>
+                        <span class="service-price">R$ 15,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Combo Builder -->
+            <div class="combo-builder-wrapper reveal-fade">
+                <div class="combo-builder-content">
+                    <div class="builder-info">
+                        <h3>Simulador de Combos Personalizado</h3>
+                        <p>Monte o seu pacote personalizado selecionando os serviços abaixo e veja o valor e tempo estimado imediatamente.</p>
+                        
+                        <div class="services-selector">
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="combo-checkbox" data-price="45" data-time="30" value="Corte de Cabelo">
+                                <span class="checkmark"></span>
+                                <span class="label-title">Corte de Cabelo</span>
+                                <span class="label-price">R$ 45,00</span>
+                            </label>
+                            
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="combo-checkbox" data-price="45" data-time="20" value="Barba Completa">
+                                <span class="checkmark"></span>
+                                <span class="label-title">Barba Completa</span>
+                                <span class="label-price">R$ 45,00</span>
+                            </label>
+                            
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="combo-checkbox" data-price="10" data-time="10" value="Sobrancelha na Navalha">
+                                <span class="checkmark"></span>
+                                <span class="label-title">Sobrancelha na Navalha</span>
+                                <span class="label-price">R$ 10,00</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="builder-result">
+                        <div class="result-box">
+                            <span class="result-title">Seu Combo Estimado</span>
+                            <div class="result-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Serviços Selecionados:</span>
+                                    <span class="detail-val" id="combo-selected-list">Nenhum</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Tempo Total:</span>
+                                    <span class="detail-val" id="combo-total-time">0 min</span>
+                                </div>
+                            </div>
+                            <div class="result-price-box">
+                                <span class="price-label">Valor Total:</span>
+                                <span class="price-value" id="combo-total-price">R$ 0,00</span>
+                            </div>
+                            <a href="https://studio7barbearia.booksy.com" target="_blank" rel="noopener" class="btn btn-primary w-full text-center" id="combo-booking-btn">
+                                Agendar Combo <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription / Club Section -->
+    <section class="subscription-section" id="subscription">
+        <div class="section-bg-effect"></div>
+        <div class="container">
+            <div class="subscription-grid">
+                <div class="subscription-info reveal-slide-right">
+                    <span class="section-tag gold-text">MEMBROS EXCLUSIVOS</span>
+                    <h2 class="section-title">Clube de Assinatura <br>Studio 7</h2>
+                    <p class="section-desc">
+                        Mantenha seu visual sempre impecável sem se preocupar em pagar a cada visita. Com a nossa assinatura mensal recorrente facilitada via Celcash, você garante prioridade na agenda, descontos especiais e benefícios exclusivos.
+                    </p>
+                    
+                    <ul class="benefits-list">
+                        <li><i class="fa-solid fa-check gold-text"></i> Cortes e barbas ilimitados ou com descontos significativos (conforme o plano)</li>
+                        <li><i class="fa-solid fa-check gold-text"></i> Prioridade no agendamento pelo WhatsApp ou Booksy</li>
+                        <li><i class="fa-solid fa-check gold-text"></i> Bebida cortesia a cada atendimento</li>
+                        <li><i class="fa-solid fa-check gold-text"></i> Desconto de 10% em produtos de modelagem e cuidados</li>
+                    </ul>
+                    
+                    <a href="https://celcash.celcoin.com.br/studio7barbearia/assinatura?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener" class="btn btn-primary btn-magnetic">
+                        Adquirir Assinatura <i class="fa-solid fa-signature"></i>
+                    </a>
+                </div>
+                
+                <div class="subscription-card-wrapper reveal-slide-left">
+                    <div class="premium-club-card">
+                        <div class="club-card-header">
+                            <div class="club-logo">
+                                <img src="logo.png" alt="Studio 7 Logo">
+                            </div>
+                            <span class="badge-vip">VIP MEMBER</span>
+                        </div>
+                        <div class="club-card-number">•••• •••• •••• 0007</div>
+                        <div class="club-card-holder">
+                            <span class="label">ASSINANTE</span>
+                            <span class="name">Seu Nome Aqui</span>
+                        </div>
+                        <div class="club-card-expires">
+                            <span class="label">DESDE</span>
+                            <span class="val">2026</span>
+                        </div>
+                        <div class="club-card-chip"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header reveal-fade">
+                <span class="section-tag">GALERIA DE CORTES</span>
+                <h2 class="section-title text-center">Nossa Arte</h2>
+                <p class="section-desc text-center max-w-600">
+                    Veja de perto a precisão do nosso trabalho. Cada fade, linha e barba é desenhada sob medida.
+                </p>
+            </div>
+            
+            <div class="gallery-filters reveal-fade">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="hair">Cabelo</button>
+                <button class="filter-btn" data-filter="beard">Barba</button>
+                <button class="filter-btn" data-filter="details">Detalhes & Sobrancelha</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Hair Cuts -->
+                <div class="gallery-item reveal-slide-up" data-category="hair">
+                    <div class="gallery-img-wrapper">
+                        <img src="fade_haircut.png" alt="Textured Crop & Fade" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="cut-title">Textured Crop & Fade</span>
+                            <span class="cut-barber">Barbeiro: Alan</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item reveal-slide-up" data-category="hair">
+                    <div class="gallery-img-wrapper">
+                        <img src="classic_pompadour.png" alt="Pompadour Clássico" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="cut-title">Pompadour Clássico</span>
+                            <span class="cut-barber">Barbeiro: Alan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beard Styles -->
+                <div class="gallery-item reveal-slide-up" data-category="beard">
+                    <div class="gallery-img-wrapper">
+                        <img src="groomed_beard.png" alt="Barba Alinhada & Degradê" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="cut-title">Barba Alinhada & Degradê</span>
+                            <span class="cut-barber">Barbeiro: Alan</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item reveal-slide-up" data-category="beard">
+                    <div class="gallery-img-wrapper">
+                        <img src="spartan_beard.png" alt="Espartana Modelada" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="cut-title">Espartana Modelada</span>
+                            <span class="cut-barber">Barbeiro: Alan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Details / Eyebrow -->
+                <div class="gallery-item reveal-slide-up" data-category="details">
+                    <div class="gallery-img-wrapper">
+                        <img src="hairline_detail.png" alt="Sobrancelha na Navalha" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="cut-title">Sobrancelha na Navalha</span>
+                            <span class="cut-barber">Barbeiro: Alan</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item reveal-slide-up" data-category="details">
+                    <div class="gallery-img-wrapper">
+                        <img src="hair_design.png" alt="Risquinho com Navalha" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="cut-title">Risquinho com Navalha</span>
+                            <span class="cut-barber">Barbeiro: Alan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal-fade">
+                <span class="section-tag">DEPOIMENTOS</span>
+                <h2 class="section-title text-center">Quem Corta, Recomenda</h2>
+                <div class="stars-summary text-center">
+                    <span class="rating-num">5.0</span>
+                    <div class="stars-list">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <span class="rating-count">Google Maps (34 Avaliações)</span>
+                </div>
+            </div>
+
+            <div class="testimonials-carousel-wrapper reveal-fade">
+                <div class="testimonials-carousel" id="testimonials-carousel">
+                    
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-content">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p class="testimonial-text">
+                                "Incrível, o barbeiro é ótimo. Corto lá faz uns 1 ano e meio. O Alan é brabo!"
+                            </p>
+                            <div class="testimonial-user">
+                                <div class="user-avatar"><i class="fa-solid fa-user"></i></div>
+                                <div class="user-info">
+                                    <h4 class="user-name">João Iacamin</h4>
+                                    <span class="user-meta">Cliente Há 1.5 Anos</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p class="testimonial-text">
+                                "Lugar top, nível técnico dos manos é muito alto, cortam bem demais, e atendimento impecável."
+                            </p>
+                            <div class="testimonial-user">
+                                <div class="user-avatar bg-gold"><i class="fa-solid fa-user-tie"></i></div>
+                                <div class="user-info">
+                                    <h4 class="user-name">Leo Santos</h4>
+                                    <span class="user-meta">Local Guide · 59 avaliações</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p class="testimonial-text">
+                                "Excelente serviço, ótimo preço e local aconchegante. Allan manda muito bem nos cortes e atende super bem. Indico para todo mundo!"
+                            </p>
+                            <div class="testimonial-user">
+                                <div class="user-avatar"><i class="fa-solid fa-user-ninja"></i></div>
+                                <div class="user-info">
+                                    <h4 class="user-name">Erich Tiuman</h4>
+                                    <span class="user-meta">Cliente Satisfeito</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="carousel-dots" id="carousel-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts, Map & Hours Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <!-- Info & Open status -->
+                <div class="contact-info reveal-slide-right">
+                    <span class="section-tag">LOCALIZAÇÃO E AGENDAMENTO</span>
+                    <h2 class="section-title">Onde Nos Encontrar</h2>
+                    <p class="section-desc">
+                        Estamos localizados no Campo Comprido em Curitiba, prontos para te atender com toda a precisão e atenção. Agende online ou dê uma passada.
+                    </p>
+                    
+                    <div class="status-badge-wrapper">
+                        <div class="status-indicator-dot" id="status-dot"></div>
+                        <span class="status-text" id="status-text">Carregando status...</span>
+                    </div>
+
+                    <div class="contact-details-list">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <div class="contact-text">
+                                <h3>Endereço</h3>
+                                <p>R. Eduardo Sprada, 4579 - Campo Comprido, Curitiba - PR, 81270-010</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-text">
+                                <h3>Telefone & WhatsApp</h3>
+                                <p>(41) 99235-0747</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-regular fa-clock"></i></div>
+                            <div class="contact-text">
+                                <h3>Horários de Atendimento</h3>
+                                <div class="hours-table">
+                                    <div class="hours-row"><span>Terça a Quinta</span> <span>09:00h - 20:00h</span></div>
+                                    <div class="hours-row font-semibold"><span>Sexta e Sábado</span> <span>09:00h - 21:00h</span></div>
+                                    <div class="hours-row text-muted"><span>Domingo e Segunda</span> <span>Fechado</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://instagram.com/studio7barbearia_" target="_blank" rel="noopener" aria-label="Acesse nosso Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/5541992350747" target="_blank" rel="noopener" aria-label="Chame no WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://studio7barbearia.booksy.com" target="_blank" rel="noopener" aria-label="Agende via Booksy"><i class="fa-regular fa-calendar-check"></i></a>
+                    </div>
+                </div>
+
+                <!-- Embed Map -->
+                <div class="contact-map reveal-slide-left">
+                    <div class="map-card">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m13!1d3602.4831676648784!2d-49.36294712476566!3d-25.45558237754668!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce304033b0069%3A0xe54e666a0e69ca84!2sR.%20Eduardo%20Sprada%2C%204579%20-%20Campo%20Comprido%2C%20Curitiba%20-%20PR%2C%2081270-010!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Localização do Studio 7 Barbearia no Campo Comprido">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="Studio 7 logo" class="footer-logo">
+                    <p class="brand-desc">Estilo e precisão no Campo Comprido. Cuidando da sua autoestima de terça a sábado.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegação</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">O Studio</a>
+                    <a href="#services">Serviços</a>
+                    <a href="#subscription">Clube de Assinatura</a>
+                </div>
+                <div class="footer-actions">
+                    <h4>Agende Já</h4>
+                    <a href="https://studio7barbearia.booksy.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                        Agendar Online
+                    </a>
+                    <a href="https://celcash.celcoin.com.br/studio7barbearia/assinatura?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                        Seja um Assinante
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Studio 7 Barbearia. Todos os direitos reservados. Orgulhosamente inclusivo 🏳️‍🌈</p>
+                <p class="dev-tag">Feito com cuidado & precisão</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button (Booking) -->
+    <a href="https://studio7barbearia.booksy.com" target="_blank" rel="noopener" class="floating-booking-btn" id="floating-booking-btn" aria-label="Agendar horário no Booksy">
+        <i class="fa-regular fa-calendar-check"></i>
+        <span>Agendar Agora</span>
+    </a>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>
